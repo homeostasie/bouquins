@@ -177,9 +177,9 @@ La PAL : [**(lien)**](https://homeostasie.github.io/bouquins/pal/)
 
 **Dimitri Gloukhovski**
 
-* [*Metro 2033*](https://homeostasie.github.io/bouquins/Dmitri-Glukhovski_metro-2033/)
-* [*Metro 2034*](https://homeostasie.github.io/bouquins/Dmitri-Glukhovski_metro-2034/)
-* [*Métro 2035*](https://homeostasie.github.io/bouquins/Dmitri-Glukhovski_metro-2035/)
+1. [*Metro 2033*](https://homeostasie.github.io/bouquins/Dmitri-Glukhovski_metro-2033/)
+2. [*Metro 2034*](https://homeostasie.github.io/bouquins/Dmitri-Glukhovski_metro-2034/)
+3. [*Métro 2035*](https://homeostasie.github.io/bouquins/Dmitri-Glukhovski_metro-2035/)
 
 **Daniel Keyes** - *Des fleurs pour Algernon*
 
