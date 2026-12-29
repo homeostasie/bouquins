@@ -108,6 +108,8 @@ La PAL : [**(lien)**](https://homeostasie.github.io/bouquins/pal/)
 
 **China Miéville** - [*The City and the City*](https://homeostasie.github.io/bouquins/China-Mieville_The-City-and-the-City/)
 
+**Anna Secret** - *Le Nord-Sud*
+
 **Georges Simenon** - *Maigret*
 * [*R1 - Pietr-le-Letton*](https://homeostasie.github.io/bouquins/Georges-Simenon_Pietr-le-Letton/)
 
@@ -316,7 +318,6 @@ La PAL : [**(lien)**](https://homeostasie.github.io/bouquins/pal/)
 [*La Haute République - Phase 2 - Jeunesse*](https://homeostasie.github.io/bouquins/La-Haute-R%C3%A9publique-Phase-2-Jeunesse/)
 1. *La Voie de la duperie* - **Justina Ireland** 
 2. *La Voie de la vengeance* - **Cavan Scott**
-
 
 [*Solo*](https://homeostasie.github.io/bouquins/SW_Solo/) - **Ann C. Crispin**
 1. *Le Coup du paradis*
