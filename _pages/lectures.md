@@ -119,6 +119,8 @@ La PAL : [**(lien)**](https://homeostasie.github.io/bouquins/pal/)
 
 **Franck Thilliez** - [*Norferville*](https://homeostasie.github.io/bouquins/Franck-Thilliez_Norferville/)
 
+**Olivier Truc** - *Le Dernier Lapon*
+
 # 2. Science Fiction
 
 ### Fantastique 
