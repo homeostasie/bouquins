@@ -9,8 +9,8 @@ comments: true
 
 Je l'avais qui traînait sur ma liseuse. Il est assez court. J'avais plutôt apprécié L'anomalie. Je me suis dit : Pourquoi pas ?
 
-Un étudiant est retrouvé mort. Son corps a été brûlé. Il est accusé de trempouiller dans des affaires de drogues. Sa mort est suspect pour Gabriel, dit le poulpe. Il va chercher à découvrir la vérité notamment avec l'aide des amis de la victime et du médecin légiste. 
+Un étudiant est retrouvé mort. Son corps a été brûlé. Il est accusé de trempouiller dans des affaires de drogues. Sa mort est suspecte pour Gabriel, dit le poulpe. Il va chercher à découvrir la vérité avec l'aide des amis de la victime et d'un médecin légiste. 
 
-Le roman se lit avec pas mal de plaisir. Il y a une bonne dose d'humour. On retrouve quelques expressions Lyonnaise. ET c'est là, la principale qualité du roman. L'enquête est un peu farfelu. Elle m'a fait penser à un épisode de Totally Spies! Le personnage principal est également un brin insupportable tant il sait tout faire et comprends tout... 
+Le roman se lit avec pas mal de plaisir. Il y a une bonne dose d'humour. On retrouve quelques expressions Lyonnaise. Et c'est là, la principale qualité du roman car l'enquête est un peu farfelue. Elle m'a fait penser à un épisode de Totally Spies ! Le personnage principal est également un brin insupportable tant il sait tout faire et comprend tout... 
 
 Bref, une lecture assez agréable mais loin d'être inoubliable. 
