@@ -5,8 +5,6 @@ permalink: /lectures/
 comments: true
 ---
 
-La PAL : [**(lien)**](https://homeostasie.github.io/bouquins/pal/)
-
 # 1. Classique
 
 **Svetlana Alexievitch** - [*La supplication*](https://homeostasie.github.io/bouquins/Alexievitch-Svetlana_La-supplication/)
@@ -108,7 +106,7 @@ La PAL : [**(lien)**](https://homeostasie.github.io/bouquins/pal/)
 
 **China Miéville** - [*The City and the City*](https://homeostasie.github.io/bouquins/China-Mieville_The-City-and-the-City/)
 
-**Anna Secret** - *Le Nord-Sud*
+**Anna Secret** - [*Le Nord-Sud*](https://homeostasie.github.io/bouquins/Anna-Secret_le-nord-sud)
 
 **Georges Simenon** - *Maigret*
 * [*R1 - Pietr-le-Letton*](https://homeostasie.github.io/bouquins/Georges-Simenon_Pietr-le-Letton/)
@@ -119,7 +117,7 @@ La PAL : [**(lien)**](https://homeostasie.github.io/bouquins/pal/)
 
 **Franck Thilliez** - [*Norferville*](https://homeostasie.github.io/bouquins/Franck-Thilliez_Norferville/)
 
-**Olivier Truc** - *Le Dernier Lapon*
+**Olivier Truc** - [*Le Dernier Lapon*](https://homeostasie.github.io/bouquins/Olivier-Truc_dernier-lapon/)
 
 # 2. Science Fiction
 
