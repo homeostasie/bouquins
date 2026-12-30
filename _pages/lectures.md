@@ -245,7 +245,7 @@ comments: true
 5. [*Les jeux de Némésis*](https://homeostasie.github.io/bouquins/James-SA-Corey_TheExpanse5-6/)
 6. [*Les cendres de Babylone*](https://homeostasie.github.io/bouquins/James-SA-Corey_TheExpanse5-6/)
 7. [*Le soulèvement de Persepolis*](https://homeostasie.github.io/bouquins/James-SA-Corey_TheExpanse7/)
-8. *La Colère de Tiamat*
+8. [*La Colère de Tiamat*](https://homeostasie.github.io/bouquins/James-SA-Corey_TheExpanse8/)
 
 **Frank Herbert** - [*Dune*](https://homeostasie.github.io/bouquins/Franck-herbert_dune/)
 1. *Dune*
