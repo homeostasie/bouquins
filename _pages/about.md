@@ -6,10 +6,6 @@ permalink: /about/
 
 ## À PROPOS
 
-Il y a une bonne dizaine d'années j'ai commencé à écrire pour ce blog. J'écris principalement pour moi, pour me rappeler, pour me faire des souvenirs, pour ùme faire plaisir. 
+J'ai commencé à écrire probablement vers 2005 quand j'avais la vingtaine. J'écris principalement pour moi, pour me rappeler, pour me faire des souvenirs, pour me faire plaisir. J'y parle un peu lecture, un peu jv, un peu sport et un peu de moi. 
 
-
-* [Lectures](/bouquins/lectures)
-* [BD](/bouquins/bd)
-* [JV](/bouquins/jv)
-* [Mooc](/bouquins/mooc)
+Le code : https://github.com/homeostasie/bouquins
